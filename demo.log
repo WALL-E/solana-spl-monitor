@@ -1,0 +1,140 @@
+🎯 Monitoring Mint: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+🚀 Starting monitor...
+🔌 RPC Endpoint: https://mainnet.helius-rpc.com/?api-key=ac0bba69-d779-429b-b74a-0aa954705bdb
+✅ Subscribing to token program logs (v1 + token-2022)...
+✅ Successfully subscribed. Waiting for transactions...
+================================================================
+✅ Found transaction related to target mint!
+  Signature: 2N9Q4S56BQekgNnNwcUrUhEd1cppk7wtqkSouW5PkCNrPsZBDpw2M5CeBHyqdQ7ndswZ68QN7NmUrCtm2NExPqxE
+  Timestamp: 2025-09-04T20:31:03+08:00
+  Slot: 364602015
+  Fee: 0.000016825 SOL
+  PreBalances: [19872844989 71437440 71437440 71437440 72161280 72161280 72161280 72161280 1 1141440 2039280 25880927097 32941449 57283739 182475105753 2039280 23385600 13237255339 6949725261670 2039544 33092828 4676172223 1141452 747831958 415811417534 1130086001439 1 521498889 4000410 1844545650 1709408 13641764]
+  PostBalances: [19872828164 71437440 71437440 71437440 72161280 72161280 72161280 72161280 1 1141440 2039280 25880927097 32941449 57283739 181647031135 2039280 23385600 13237255339 6950553336288 2039544 33092828 4676172223 1141452 747831958 415811417534 1130086001439 1 521498889 4000410 1844545650 1709408 13641764]
+  PreTokenBalances:
+    acctIdx=10 owner=2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=61850.96237 (raw=61850962370 decimals=6)
+    acctIdx=11 owner=2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my mint=So11111111111111111111111111111111111111112 amount=25.878887817 (raw=25878887817 decimals=9)
+    acctIdx=14 owner=5BKxfWMbmYBAEWvyPZS9esPducUba9GqyMjtLCfbaqyF mint=So11111111111111111111111111111111111111112 amount=182.469956473 (raw=182469956473 decimals=9)
+    acctIdx=15 owner=5BKxfWMbmYBAEWvyPZS9esPducUba9GqyMjtLCfbaqyF mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=82022.936305 (raw=82022936305 decimals=6)
+    acctIdx=18 owner=8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj mint=So11111111111111111111111111111111111111112 amount=6949.708386119 (raw=6949708386119 decimals=9)
+    acctIdx=19 owner=8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=1404560.00841 (raw=1404560008410 decimals=6)
+  PostTokenBalances:
+    acctIdx=10 owner=2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=61850.965633 (raw=61850965633 decimals=6)
+    acctIdx=11 owner=2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my mint=So11111111111111111111111111111111111111112 amount=25.878887817 (raw=25878887817 decimals=9)
+    acctIdx=14 owner=5BKxfWMbmYBAEWvyPZS9esPducUba9GqyMjtLCfbaqyF mint=So11111111111111111111111111111111111111112 amount=181.641881855 (raw=181641881855 decimals=9)
+    acctIdx=15 owner=5BKxfWMbmYBAEWvyPZS9esPducUba9GqyMjtLCfbaqyF mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=82195.24203 (raw=82195242030 decimals=6)
+    acctIdx=18 owner=8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj mint=So11111111111111111111111111111111111111112 amount=6950.536460737 (raw=6950536460737 decimals=9)
+    acctIdx=19 owner=8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount=1404387.699422 (raw=1404387699422 decimals=6)
+  Token balance changes (accountIndex -> delta):
+    acctIdx=19 delta=-172308988
+    acctIdx=10 delta=+3263
+    acctIdx=11 delta=0
+    acctIdx=14 delta=-828074618
+    acctIdx=15 delta=+172305725
+    acctIdx=18 delta=+828074618
+  Accounts:
+    [00] 2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my signer=true writable=true
+    [01] 2gfWtfhENEDvBDPgQLjxCZdKN2CUx6MuD6PFf33r2FoJ signer=false writable=true
+    [02] DWQhzj7wsWNUEMZM9THwoUWqtoMRKVaVSpEDBLsPXHvB signer=false writable=true
+    [03] J4hQPukJ9AETgLuxhGfXQfSZ3ZjEphDYhKW7fmPQUSek signer=false writable=true
+    [04] HVuYW74ajomNR6pEzsdaD682927x2e18a6LdvTKfudUj signer=false writable=true
+    [05] 6uu8ciiYyBds8kVKSuYc5pVuo49wyRrQ25wEmdJDnp5y signer=false writable=true
+    [06] 9U7qaFspMpESCptyHZyPok5Bf2Hh97z8iMvcUbTEFuTH signer=false writable=true
+    [07] GpTybAYJ8899axRzSBLBEbHNhC1gnz1z7CtMQpC11x8N signer=false writable=true
+    [08] ComputeBudget111111111111111111111111111111 signer=false writable=false
+    [09] 2VxcbQDXkbaLHzShMsJGieXGTd239FbNseX1Qx6yLW7V signer=false writable=false
+  Log Messages:
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program 2VxcbQDXkbaLHzShMsJGieXGTd239FbNseX1Qx6yLW7V invoke [1]
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo invoke [2]
+    Program log: Instruction: Swap2
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo invoke [3]
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo consumed 2203 of 183560 compute units
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: TransferChecked
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6292 of 178710 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: TransferChecked
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6238 of 169582 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo consumed 47974 of 210339 compute units
+    Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+    Program CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK invoke [2]
+    Program log: Instruction: SwapV2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: TransferChecked
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6238 of 80409 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: TransferChecked
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6245 of 71147 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: QMbN6CYIceJ05wCcEx+FajBi2hyyXuwbtRiRc1/fR1bb/Xwn9WYvgBi5pYwSBc0YRyI9xEZQYYv4Ssotzi8/RjxSbIMzda486F7Fv7JqZcUTk/GJPoQIhyrJ57njDyxNi2fCh+DfCEk2aZP8Yys5DRG40K7M3t1vfJ3oXUNxGzBq7qfu159OAXpqWzEAAAAAAAAAAAAAAAD8OUUKAAAAAAAAAAAAAAAAAV2z+12JRch0AAAAAAAAAAAQzk6QXBMAAAAAAAAAAAAArcL//w==
+    Program CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK consumed 99661 of 158526 compute units
+    Program CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK success
+    Program 2VxcbQDXkbaLHzShMsJGieXGTd239FbNseX1Qx6yLW7V consumed 155772 of 214550 compute units
+    Program 2VxcbQDXkbaLHzShMsJGieXGTd239FbNseX1Qx6yLW7V success
+  Inner Instructions:
+    Parent Instruction Index: 3
+      Program: invalid-program-index(12) Accounts: [idx=13(out-of-range) idx=12(out-of-range) idx=14(out-of-range) idx=15(out-of-range) idx=10(out-of-range) idx=11(out-of-range) idx=25(out-of-range) idx=24(out-of-range) idx=16(out-of-range) idx=12(out-of-range) 2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my idx=21(out-of-range) idx=21(out-of-range) idx=27(out-of-range) idx=28(out-of-range) idx=12(out-of-range) 2gfWtfhENEDvBDPgQLjxCZdKN2CUx6MuD6PFf33r2FoJ DWQhzj7wsWNUEMZM9THwoUWqtoMRKVaVSpEDBLsPXHvB J4hQPukJ9AETgLuxhGfXQfSZ3ZjEphDYhKW7fmPQUSek] Data(hex): 414b3f4ceb5b5b883d2d450a00000000000000000000000000000000
+      Program: invalid-program-index(12) Accounts: [idx=28(out-of-range)] Data(hex): e445a52e51cb9a1d516ce3becdd00ac43e13fe5e0d30c228f3f832d3bd566e4f156ebdf5782d942bd5ea82a33b2187c618b9a58c1205cd1847223dc44650618bf84aca2dce2f3f463c526c833375ae3c54e1ffff55e1ffff3d2d450a000000007a6a5b310000000000428e0000000000001c07000000000000c73903000000000000000000000000000000000000000000
+      Program: invalid-program-index(21) Accounts: [idx=10(out-of-range) idx=24(out-of-range) idx=15(out-of-range) 2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my] Data(hex): 0c3d2d450a0000000006
+      Program: invalid-program-index(21) Accounts: [idx=14(out-of-range) idx=25(out-of-range) idx=11(out-of-range) idx=13(out-of-range)] Data(hex): 0c7a6a5b310000000009
+      Program: invalid-program-index(29) Accounts: [2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my idx=30(out-of-range) idx=17(out-of-range) idx=11(out-of-range) idx=10(out-of-range) idx=18(out-of-range) idx=19(out-of-range) idx=20(out-of-range) idx=21(out-of-range) idx=22(out-of-range) idx=27(out-of-range) idx=25(out-of-range) idx=24(out-of-range) HVuYW74ajomNR6pEzsdaD682927x2e18a6LdvTKfudUj 6uu8ciiYyBds8kVKSuYc5pVuo49wyRrQ25wEmdJDnp5y 9U7qaFspMpESCptyHZyPok5Bf2Hh97z8iMvcUbTEFuTH GpTybAYJ8899axRzSBLBEbHNhC1gnz1z7CtMQpC11x8N idx=31(out-of-range)] Data(hex): 2b04ed0b1ac91e627a6a5b310000000000000000000000000000000000000000000000000000000001
+      Program: invalid-program-index(21) Accounts: [idx=11(out-of-range) idx=25(out-of-range) idx=18(out-of-range) 2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my] Data(hex): 0c7a6a5b310000000009
+      Program: invalid-program-index(21) Accounts: [idx=19(out-of-range) idx=24(out-of-range) idx=10(out-of-range) idx=17(out-of-range)] Data(hex): 0cfc39450a0000000006
+--- Instruction Details ---
+  Instruction #0 (program: ComputeBudget111111111111111111111111111111):
+    Raw Data (hex): 02d8470300
+    Program not token, skipping detailed decode.
+  Instruction #1 (program: ComputeBudget111111111111111111111111111111):
+    Raw Data (hex): 03d8d6000000000000
+    Program not token, skipping detailed decode.
+  Instruction #2 (program: ComputeBudget111111111111111111111111111111):
+    Raw Data (hex): 04d0dd0600
+    Program not token, skipping detailed decode.
+  Instruction #3 (program: 2VxcbQDXkbaLHzShMsJGieXGTd239FbNseX1Qx6yLW7V):
+    acct[00] idx=00 2fWyMU2S5ZJMwq9Ay2bwvnfRfiugkJbjWZ8WqKMtD8my signer=true writable=true
+    acct[01] idx=21 (out of range)
+    acct[02] idx=22 (out of range)
+    acct[03] idx=23 (out of range)
+    acct[04] idx=10 (out of range)
+    acct[05] idx=11 (out of range)
+    acct[06] idx=10 (out of range)
+    acct[07] idx=24 (out of range)
+    acct[08] idx=25 (out of range)
+    acct[09] idx=24 (out of range)
+    acct[10] idx=26 (out of range)
+    acct[11] idx=12 (out of range)
+    acct[12] idx=13 (out of range)
+    acct[13] idx=14 (out of range)
+    acct[14] idx=15 (out of range)
+    acct[15] idx=16 (out of range)
+    acct[16] idx=27 (out of range)
+    acct[17] idx=28 (out of range)
+    acct[18] idx=01 2gfWtfhENEDvBDPgQLjxCZdKN2CUx6MuD6PFf33r2FoJ signer=false writable=true
+    acct[19] idx=02 DWQhzj7wsWNUEMZM9THwoUWqtoMRKVaVSpEDBLsPXHvB signer=false writable=true
+    acct[20] idx=03 J4hQPukJ9AETgLuxhGfXQfSZ3ZjEphDYhKW7fmPQUSek signer=false writable=true
+    acct[21] idx=29 (out of range)
+    acct[22] idx=30 (out of range)
+    acct[23] idx=17 (out of range)
+    acct[24] idx=18 (out of range)
+    acct[25] idx=19 (out of range)
+    acct[26] idx=20 (out of range)
+    acct[27] idx=27 (out of range)
+    acct[28] idx=04 HVuYW74ajomNR6pEzsdaD682927x2e18a6LdvTKfudUj signer=false writable=true
+    acct[29] idx=05 6uu8ciiYyBds8kVKSuYc5pVuo49wyRrQ25wEmdJDnp5y signer=false writable=true
+    acct[30] idx=06 9U7qaFspMpESCptyHZyPok5Bf2Hh97z8iMvcUbTEFuTH signer=false writable=true
+    acct[31] idx=07 GpTybAYJ8899axRzSBLBEbHNhC1gnz1z7CtMQpC11x8N signer=false writable=true
+    acct[32] idx=31 (out of range)
+📬 Potential transaction detected (program: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA), signature: 4xTixbgtr66EdM8NndNQEeSWBsYVnvyqrqJhDqXAvyRTWbXNVeZUp62aiQ2KHuqYi4JotpYrQm3KZRn4wUzbHzTU
+    Raw Data (hex): 3d2d450a0000000000000000000000009e62bb1505000a01000c0a00000000000104000000000000000000000000ffff
+    Program not token, skipping detailed decode.
+================================================================

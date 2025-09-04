@@ -28,11 +28,9 @@ import (
 func main() {
 	// --- Configuration ---
 	// As of September 2025, from our location in Taiwan, we connect to Solana mainnet.
-	// wssURL := "wss://api.mainnet-beta.solana.com"
-	wssURL := "wss://mainnet.helius-rpc.com/?api-key=ac0bba69-d779-429b-b74a-0aa954705bdb"
+	wssURL := "wss://api.mainnet-beta.solana.com"
 	// use official mainnet RPC host
-	// rpcURL := "https://api.mainnet-beta.solana.com"
-	rpcURL := "https://mainnet.helius-rpc.com/?api-key=ac0bba69-d779-429b-b74a-0aa954705bdb"
+	rpcURL := "https://api.mainnet-beta.solana.com"
 
 	// parse flags
 	var debugTx string
@@ -397,16 +395,16 @@ func processTransaction(client *rpc.Client, sig solana.Signature, targetMint sol
 					// safe program id lookup (uint16 -> int)
 					pidIdx := int(innInst.ProgramIDIndex)
 					pidStr := fmt.Sprintf("invalid-program-index(%d)", pidIdx)
-					if pidIdx >= 0 && pidIdx < len(tx.Message.AccountKeys) {
-						pidStr = tx.Message.AccountKeys[pidIdx].String()
+					if pidIdx >= 0 && pidIdx < len(accountKeys) {
+						pidStr = accountKeys[pidIdx].String()
 					}
 
 					// safely map account indices to strings
 					acctStrs := make([]string, len(innInst.Accounts))
 					for i, ai := range innInst.Accounts {
 						aiIdx := int(ai)
-						if aiIdx >= 0 && aiIdx < len(tx.Message.AccountKeys) {
-							acctStrs[i] = tx.Message.AccountKeys[aiIdx].String()
+						if aiIdx >= 0 && aiIdx < len(accountKeys) {
+							acctStrs[i] = accountKeys[aiIdx].String()
 						} else {
 							acctStrs[i] = fmt.Sprintf("idx=%d(out-of-range)", aiIdx)
 						}
@@ -448,7 +446,6 @@ func processTransaction(client *rpc.Client, sig solana.Signature, targetMint sol
 				if db, derr := base58.Decode(instruction.Data); derr == nil {
 					dataBytes = db
 				} else {
-					// fallback: try base64 (rare)
 					fmt.Printf("    Warning: failed base58 decode for instruction data: %v\n", derr)
 				}
 			}
@@ -464,11 +461,6 @@ func processTransaction(client *rpc.Client, sig solana.Signature, targetMint sol
 					} else {
 						instAccounts[k] = &solana.AccountMeta{PublicKey: solana.PublicKey{}}
 					}
-				}
-				// safe data bytes (instruction.Data is []byte)
-				dataBytes := instruction.Data
-				if dataBytes == nil {
-					dataBytes = []byte{}
 				}
 				decoded, derr := token.DecodeInstruction(instAccounts, dataBytes)
 				if derr != nil {

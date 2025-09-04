@@ -20,24 +20,10 @@ ws_url: "wss://api.mainnet-beta.solana.com"
 mint_address: "YourToken2022MintAddressHere"
 
 # 运行
-go run ./cmd/monitor
+TARGET_MINT="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" go run main.go
 ```
 
 ## 示例输出
 
-```
-{
-  "signature": "5jZ....",
-  "slot": 217218855,
-  "block_time": "2025-09-01T10:12:43Z",
-  "type": "transferChecked",
-  "mint": "YourToken2022MintAddressHere",
-  "amount": "1000000",
-  "decimals": 6,
-  "source": "SourceTokenAccount",
-  "destination": "DestinationTokenAccount",
-  "authority": "OwnerPubKey",
-  "is_inner": false
-}
-```
+详细查看文件 demo.log
 
